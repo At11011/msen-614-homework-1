@@ -1,0 +1,69 @@
+\input{./src/main.sty}
+% Additional SI unit for Fahrenheit
+\DeclareSIUnit\fahrenheit{\degree F}
+
+\begin{document}
+
+% Include title page
+\input{./src/titlepage.tex}
+
+\begin{enumerate}
+  \item In an SEM, you have well aligned the beam and found that the probe
+    size (spot size) to be \SI{16}{\nano\meter}.
+    \begin{itemize}
+      \item What is the resolution of the instrument
+        in this condition? (1pt)
+
+        \boxedanswer{
+          In this case, the resolution of the instrument is twice the
+          spot size. So the resolution would be
+          $\SI{16}{\nano\meter}\times 2 = \boxed{\SI{32}{\nano\meter}}.$
+
+
+          \centering
+          \includegraphics[width=0.6\textwidth]{./assets/figure_1.png}
+        }
+
+      \item In all the images you have taken, you always
+        have that resolution. Is this statement correct? Why? (2pts)
+
+        \boxedanswer{
+          $\boxed{\text{This is not always the case}}$. If the pixel
+          resolution is less than
+          the fundmental limit, then the resolution of the image is limited
+          to the pixel resolution. For example, if the image has 5 pixels
+          per \si{\micro\meter}, then the resolution is
+          $\SI{1}{\micro\meter}/5 = \SI{0.2}{\micro\meter} =
+          \SI{200}{\nano\meter}$
+        }
+
+    \end{itemize}
+
+    \pagebreak
+
+  \item You have a brighter pixel (250 intensity) among bright pixels
+    (200 intensity). You
+    also have a darker pixel (50 intensity) among dark pixels (100
+    intensity). The
+    intensity differences are 50 in both cases. Which scenario gives
+    you a better contrast
+    and why? (2 pts)
+
+    \boxedanswer{
+      The contrast is calculated by taking the ratio between the intensity
+      difference between the light and dark pixels and dividing it by the
+      intensity of the dark pixel.
+
+      \begin{align*}
+        C_\text{light} &= \frac{250 - 200}{200} = \boxed{0.25} \\
+        C_\text{dark} &= \frac{100 - 50}{50} = \boxed{1}
+      \end{align*}
+
+      The darker scenario works better.
+    }
+
+  \item
+
+\end{enumerate}
+
+\end{document}
